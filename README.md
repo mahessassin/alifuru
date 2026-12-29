@@ -19,7 +19,7 @@ Aksara Alifuru **belum ada di Unicode**. Hurufnya ditaruh di Area Penggunaan Pri
 | U+E1A0–U+E1A9 | angka 0 sampai 9 |
 | U+E1AA | angka 10 |
 
-Bentuk hurufnya mengikuti tabel huruf "ALIFURU" yang beredar luas di internet, digambar ulang dengan goresan bulat. Fontnya dibangun oleh `_alat/buat-font.py` dengan FontForge (`fontforge -lang=py -script _alat/buat-font.py`). Rentang U+E180 dipilih agar tidak bertabrakan dengan font Tambo Alam (U+E000–U+E01F), Adil Talino (U+E100–U+E12F), dan Lut Tawar (U+E140–U+E15F). Nama font diambil dari Nunusaku, tempat asal-usul dalam cerita lisan orang Seram.
+Bentuk hurufnya dijiplak apa adanya dari tabel huruf "ALIFURU" yang beredar luas di internet (versi merah): tiap glyph dipotong dari gambar tabel, diperbesar, lalu dijadikan vektor dengan potrace (`_alat/jiplak.py` → `_alat/jiplak/*.svg`). Fontnya dirakit oleh `_alat/buat-font.py` dengan FontForge (`fontforge -lang=py -script _alat/buat-font.py`). Rentang U+E180 dipilih agar tidak bertabrakan dengan font Tambo Alam (U+E000–U+E01F), Adil Talino (U+E100–U+E12F), dan Lut Tawar (U+E140–U+E15F). Nama font diambil dari Nunusaku, tempat asal-usul dalam cerita lisan orang Seram.
 
 ## Cara kerja
 

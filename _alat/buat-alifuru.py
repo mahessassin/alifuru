@@ -302,7 +302,7 @@ HURUF_HTML = f'''<section class="ref" id="huruf"><div class="wrap">
     <h2>Huruf aksara Alifuru</h2>
     <span class="aks" aria-hidden="true">{JUDUL}</span>
     <p class="cat">Klik huruf untuk menambahkannya ke kotak Latin.</p>
-    <p class="cat">Bentuk huruf mengikuti tabel aksara Alifuru yang beredar luas, digambar ulang dengan goresan bulat. Kodenya di Area Penggunaan Pribadi Unicode, karena aksara Alifuru belum ada di Unicode.</p>
+    <p class="cat">Bentuk huruf dijiplak apa adanya dari tabel aksara Alifuru yang beredar luas. Kodenya di Area Penggunaan Pribadi Unicode, karena aksara Alifuru belum ada di Unicode.</p>
   </div>
   <h3>Huruf <span class="aks" aria-hidden="true">{HURUF_A}</span><small>21 huruf, tanpa huruf besar-kecil</small></h3>
   <div class="grid" id="g-wyanjana"></div>
@@ -339,8 +339,8 @@ FAQ = [
      'Ya. Tabelnya memuat angka 0 sampai 9 dan satu simbol untuk 10. Di situs ini bilangan ditulis angka demi angka, kecuali bilangan 10 yang memakai simbolnya sendiri. Tanda baca dibiarkan seperti huruf Latin.',
      'Ya. Tabelnya memuat angka 0 sampai 9 dan satu simbol untuk 10. Di situs ini bilangan ditulis angka demi angka, <i>2026</i> ' + A_(C_2026) + ', kecuali bilangan <b>10</b> yang memakai simbolnya sendiri ' + A_(C_10) + '. Tanda baca dibiarkan seperti huruf Latin.'),
     ('Dari mana bentuk huruf di situs ini?',
-     'Font Nunusaku digambar oleh Mahesa Muhammad Elba dengan goresan bulat, mengikuti tabel huruf "ALIFURU" yang beredar luas di internet dan pajangan aksara Alifuru buatan SMK di Masohi. Nama font diambil dari Nunusaku, tempat asal-usul dalam cerita lisan orang Seram. Font ini berlisensi SIL Open Font License 1.1.',
-     'Font <b>Nunusaku</b> digambar oleh Mahesa Muhammad Elba dengan goresan bulat, mengikuti tabel huruf "ALIFURU" yang beredar luas di internet dan pajangan aksara Alifuru buatan SMK di Masohi. Nama font diambil dari Nunusaku, tempat asal-usul dalam cerita lisan orang Seram. Font ini berlisensi SIL Open Font License 1.1.<br><small>' + SUMBER_HTML + '</small>'),
+     'Font Nunusaku dibuat oleh Mahesa Muhammad Elba dengan menjiplak bentuk huruf apa adanya dari tabel huruf "ALIFURU" yang beredar luas di internet, yang juga dipakai pada pajangan aksara Alifuru buatan SMK di Masohi. Nama font diambil dari Nunusaku, tempat asal-usul dalam cerita lisan orang Seram. Font ini berlisensi SIL Open Font License 1.1.',
+     'Font <b>Nunusaku</b> dibuat oleh Mahesa Muhammad Elba dengan menjiplak bentuk huruf apa adanya dari tabel huruf "ALIFURU" yang beredar luas di internet, yang juga dipakai pada pajangan aksara Alifuru buatan SMK di Masohi. Nama font diambil dari Nunusaku, tempat asal-usul dalam cerita lisan orang Seram. Font ini berlisensi SIL Open Font License 1.1.<br><small>' + SUMBER_HTML + '</small>'),
     ('Apakah alih aksara Alifuru ini gratis dan aman?',
      'Ya, gratis. Semua proses berjalan di browser, jadi teks yang diketik dan foto yang diunggah tidak dikirim ke server.',
      'Ya, gratis. Semua proses berjalan di browser, jadi teks yang diketik dan foto yang diunggah tidak dikirim ke server.'),
